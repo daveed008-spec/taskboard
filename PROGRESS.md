@@ -30,9 +30,9 @@ A multi-user task board (workspaces, boards, columns, cards, comments, activity 
 ## Status
 - [x] Environment: WSL2, Ubuntu, Git, Node, Cursor, GitHub SSH
 - [x] Design doc, ER diagram, schema, ADRs
-- [ ] Docker Desktop
-- [ ] Repo structure and this file (in progress)
-- [ ] Week 0a: Git beyond commits, TypeScript, React hooks
+- [x] Docker Desktop
+- [x] Repo structure and this file
+- [x] Week 0a: Git beyond commits, TypeScript, React hooks
 - [ ] Week 0b: HTTP, SQL in psql, throwaway Express + Postgres API
 - [ ] Phase 2: Backend and database
 
